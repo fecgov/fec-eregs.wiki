@@ -33,3 +33,6 @@ To uninstall a plugin, run this command:
 &nbsp;
 ### --[8] switch bind app to new db 
 modify manifest_<space>.yml file and push 
+
+&nbsp;
+Ref: [Backup or Restore Wagtail PostgreSQL database in dev, staging, or production](https://github.com/fecgov/fec-cms/wiki/Backup-or-Restore-Wagtail-PostgreSQL-database-in-dev,-staging,-or-production)
