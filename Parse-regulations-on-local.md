@@ -25,8 +25,7 @@ A high-level skeleton for running the API and parsing the regulations locally is
        - `pip install -r requirements.txt`
        - `pip install -r requirements_dev.txt`
      - If you run into any problems at this point,  it's not an eregs issue--it's likely a pyenv/brew issue which can most likely be resolved with updating brew and pyenv.
-  - Ensure a file named local_settings.py is in the project root. The content of the file is available by searching Slack (it's in the #gettingstarteddev channel: https://fecgov.slack.com/archives/C5SG6NXEY/p1607780508095800)
-  - Or you can add the following lines to `local_settings.py`:
+  - Add the following lines to `local_settings.py`:
 
 ```
 API_BASE = 'http://localhost:8000/api/'
