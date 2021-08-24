@@ -88,7 +88,11 @@ How to setup two terminals (eregs API and regulation parsing)
   - Check message display in parser terminal which should finish all regulations, the last one is 9039.
     <br />e.g. "Export output - 11 CFR 9039, Destination: http://localhost:8000/api..."
   - Check local eregs_local database. 
-    <br /><br />e.g. There are 45 rows in regcore_notice table and 5553 rows in regcore_document table in 2021.
+    <br />e.g. There are 45 rows in regcore_notice table and 5553 rows in regcore_document table in 2021.
+  - Test local eregs API. It will show all 45 regulations in new year.
+  ```
+  http://127.0.0.1:8000/
+  ```
 
 ### Setup the local eregs API to run against the live eregs API
 If you aren't working on the parser, you may want to just configure the application to run against the live API:
