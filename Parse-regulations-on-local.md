@@ -46,14 +46,10 @@ How to setup two terminals (eregs API and regulation parsing)
     $ echo "API_BASE = 'https://fec-prod-eregs.app.cloud.gov/regulations/api/'" >> local_settings.py
     $ python manage.py runserver
     ```
-  - Test local eregs API. It will show all 45 regulations.
+  - Test local eregs API. It will show all 45 regulations (5 mins).
     ```
     http://127.0.0.1:8000/
     ```
-  - Once the eregs API is running locally, keep the terminal on.
-    
-
-- Setup parser terminal: 
   - Replace the following lines to **local_settings.py**:
     ```
     API_BASE = 'http://localhost:8000/api/'
@@ -71,7 +67,16 @@ How to setup two terminals (eregs API and regulation parsing)
     $ dropdb eregs_local
     $ createdb eregs_local 
     ```
-  - Open a new terminal and go to eregs repo. Create Python virtualenv 3.6.1 and activate it.
+  - Run migrate and start server
+    ```
+    $ python manage.py migrate
+    $ python manage.py runserver
+    ```
+  - Once the eregs API server is running, keep the terminal on.
+   
+
+- Setup parser terminal: 
+ - Open a new terminal and go to eregs repo. Create Python virtualenv 3.6.1 and activate it.
     ```
     $ pyenv virtualenv 3.6.1 eregs-parsing
     $ pyenv activate eregs-parsing`
