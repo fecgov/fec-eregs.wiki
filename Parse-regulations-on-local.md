@@ -76,7 +76,7 @@ How to setup two terminals (eregs API and regulation parsing)
    
 
 - Setup parser terminal: 
- - Open a new terminal and go to eregs repo. Create Python virtualenv 3.6.1 and activate it.
+  - Open a new terminal and go to eregs repo. Create Python virtualenv 3.6.1 and activate it.
     ```
     $ pyenv virtualenv 3.6.1 eregs-parsing
     $ pyenv activate eregs-parsing`
