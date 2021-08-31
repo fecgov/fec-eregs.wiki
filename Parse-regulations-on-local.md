@@ -20,16 +20,14 @@ How to setup two terminals (eregs API and regulation parsing)
     $ pyenv activate eregs
     $ git clone git@github.com:fecgov/fec-eregs.git
     ```
-  - Install node dependencies (check circalci/config.yml--as of August 24, 2021)
+  - Install dependencies (check circleci/config.yml--as of August 24, 2021)
     ```
     $ nvm install v10.16.0
     $ nvm use 10.16.0
     $ nvm alias default 10.16.0
     $ npm install -g grunt-cli
-    $ npm install
-    $ npm run build
     ```
-  - Install Python dependencies
+  - Install Python / Node dependencies
     ```
     $ rm -rf node_modules/ # if exist
     $ pip install -r requirements.txt
@@ -41,7 +39,7 @@ How to setup two terminals (eregs API and regulation parsing)
     $ python manage.py migrate
     $ python manage.py compile_frontend   
     ```
-  - Create **local_settings.py** (first time need) and point to prod eregs api
+  - Create **local_settings.py** (first time need) and point to prod eregs api, to make sure local eregs API work correctly.
     ```
     $ echo "API_BASE = 'https://fec-prod-eregs.app.cloud.gov/regulations/api/'" >> local_settings.py
     $ python manage.py runserver
@@ -50,7 +48,7 @@ How to setup two terminals (eregs API and regulation parsing)
     ```
     http://127.0.0.1:8000/
     ```
-  - Replace the following lines to **local_settings.py**:
+  - Replace the following lines in **local_settings.py**:
     ```
     API_BASE = 'http://localhost:8000/api/'
     DATABASES = {
@@ -62,8 +60,9 @@ How to setup two terminals (eregs API and regulation parsing)
       }
     }
     ```
-  - Re-create eregs_local database (current version is PostgreSQL 11)
+  - Re-create eregs_local database (current version is PostgreSQL 11) 
     ```
+    $ Ctrl + C # stop API server
     $ dropdb eregs_local
     $ createdb eregs_local 
     ```
