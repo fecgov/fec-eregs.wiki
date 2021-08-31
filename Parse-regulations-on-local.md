@@ -1,7 +1,7 @@
 ### Summary
 The eregs API and parsing functions reside in the same repository. As the repository has evolved, the programming language versions and their packages needed to support both functions have diverged. 
 
-In particular--and specific to the need to run the eregs API locally while also being able to parse the regulations locally--as of August 24, 2021, eregs uses:
+To parse the regulations locally--as of August 24, 2021, eregs uses:
 
 A high-level skeleton for running the API and parsing the regulations locally is:
 - Use two terminals, one for running the eregs API and the other for parsing 
