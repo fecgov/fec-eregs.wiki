@@ -1,26 +1,26 @@
 ### Summary
 The eregs API and parsing functions reside in the same repository. As the repository has evolved, the programming language versions and their packages needed to support both functions have diverged. 
 
-To parse the regulations locally--as of August 24, 2021, eregs uses:
+To parse the regulations locally--as of December 7, 2021, eregs uses:
 
 A high-level skeleton for running the API and parsing the regulations locally is:
 - Use two terminals, one for running the eregs API and the other for parsing 
-  - Python **3.7.9** for running the eregs API
+  - Python **3.7.12** for running the eregs API
   - Python **3.6.1** for parsing the FEC's regulations
 
 - Install two different set of requirements files
-  - **requirements.txt** and **requirements_dev.txt** for running the eregs API
+  - **requirements.txt** for running the eregs API
   - **requirements-parsing.txt** for parsing the FEC's regulations
 
-How to setup two terminals (eregs API and regulation parsing)
-- Setup API terminal: 
+How to setup two terminals (eregs API and parser)
+- Setup eregs API terminal: 
   - Create Python virtualenv and clone fec-eregs repo
     ```
-    $ pyenv virtualenv 3.7.9 eregs
+    $ pyenv virtualenv 3.7.12 eregs
     $ pyenv activate eregs
     $ git clone git@github.com:fecgov/fec-eregs.git
     ```
-  - Install dependencies (check circleci/config.yml--as of August 24, 2021)
+  - Setup node and npm (check circleci/config.yml--as of December 7, 2021)
     ```
     $ nvm install v10.16.0
     $ nvm use 10.16.0
@@ -31,8 +31,6 @@ How to setup two terminals (eregs API and regulation parsing)
     ```
     $ rm -rf node_modules/ # if exist
     $ pip install -r requirements.txt
-    $ pip install -r requirements_dev.txt
-    $ pip install -r requirements_test.txt
     $ pip freeze # check the packages and libraries version installed
     $ npm install
     $ npm run build
@@ -81,7 +79,7 @@ How to setup two terminals (eregs API and regulation parsing)
     $ pyenv activate eregs-parsing`
     $ pip install -r requirements-parsing.txt
     ```
-  - Start to parse the regulation, It will take about 10 minutes.
+  - Start parsing the regulations. It will take about 10 minutes to write 45 regulations to the eregs API .
     ```
     $ python load_regs/load_fec_regs.py local
     ````
