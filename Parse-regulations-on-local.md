@@ -20,7 +20,7 @@ How to setup two terminals (eregs API and parser)
     $ pyenv activate eregs
     $ git clone git@github.com:fecgov/fec-eregs.git
     ```
-  - Setup node and npm (check circleci/config.yml--as of December 7, 2021)
+  - Setup node environment (check circleci/config.yml--as of December 7, 2021)
     ```
     $ nvm install v10.16.0
     $ nvm use 10.16.0
