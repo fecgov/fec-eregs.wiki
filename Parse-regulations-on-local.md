@@ -22,18 +22,21 @@ How to setup two terminals (eregs API and parser)
     pyenv activate venv-eregs
     pip install -r requirements.txt
     ```
-  - Create **local_settings.py** in fec-eregs repo (if one doesn't exist) with the following configuration
+  - Create **local_settings.py** in fec-eregs repo (if one doesn't exist) 
+    ```    
+    echo API_BASE = 'http://localhost:8000/api/' >> local_settings.py
     ```
-    API_BASE = 'http://localhost:8000/api/'
-    DATABASES = {
-      'default': {
-        'ENGINE': 'django.db.backends.postgresql_psycopg2',
-        'NAME': 'eregs_local',
-        'HOST': '127.0.0.1',
-        'PORT': '5432',
-      }
-    }
-    ```
+   - Copy the following database configuration onto the `local_setting.py` file
+     ```
+         DATABASES = {
+           'default': {
+             'ENGINE': 'django.db.backends.postgresql_psycopg2',
+             'NAME': 'eregs_local',
+             'HOST': '127.0.0.1',
+             'PORT': '5432',
+           }
+         }
+      ```
   - Create `eregs_local` database (Database name should match with the `NAME` variable inside `local_settings.py`) 
     ```
     dropdb eregs_local # if exist
@@ -99,5 +102,5 @@ Without parsing regulations on local, run the eregs app by pointing to productio
 - Change the `API_BASE` variable value in local_settings.py to point to production eregs API. It will show all 45 regulations for the year 202x.
 
   ```bash
-    echo "API_BASE = 'https://fec-prod-eregs.app.cloud.gov/regulations/api/'" >> local_settings.py
+    echo API_BASE = 'https://fec-prod-eregs.app.cloud.gov/regulations/api/'>> local_settings.py
   ```
