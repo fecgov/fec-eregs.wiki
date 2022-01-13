@@ -10,6 +10,8 @@ A high-level skeleton for running the API and parsing the regulations locally is
   - **requirements.txt** for running the eregs API
   - **requirements-parsing.txt** for parsing the FEC's regulations
 
+### Setup and parse the latest 202x regulations on local environment
+
 How to setup two terminals (eregs API and parser)
 - Setup eregs API terminal: 
   - Clone fec-eregs repo and create python virtualenv and
