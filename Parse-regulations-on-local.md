@@ -17,7 +17,7 @@ How to setup two terminals (eregs API and parser)
   - Clone fec-eregs repo and create python virtualenv and
     
     ```
-    git clone [git@github.com:fecgov/fec-eregs.git](https://github.com/fecgov/fec-eregs.git)
+    git clone https://github.com/fecgov/fec-eregs.git
     pyenv virtualenv 3.8.x venv-eregs
     pyenv activate venv-eregs
     pip install -r requirements.txt
