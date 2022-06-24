@@ -44,9 +44,9 @@ How to setup two terminals (eregs API and parser)
     ```
   - Setup node environment
     ```
-    nvm install v14.13.0
-    nvm use 14.13.0
-    nvm alias default 14.13.0
+    nvm install v14.15.5
+    nvm use 14.15.5
+    nvm alias default 14.15.5
     npm install -g grunt-cli
     ```
   - Install dependencies from package.json
