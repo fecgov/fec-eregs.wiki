@@ -2,7 +2,7 @@
 The eregs API and parsing functions reside in the same repository. As the repository has evolved, the programming language versions and their packages needed to support both functions have diverged. 
 
 A high-level skeleton for running the API and parsing the regulations locally is:
-- Use two Python **3.8.x** virtual environment terminals: 
+- Use two Python **3.9.x** virtual environment terminals: 
   - First for running the eregs API
   - Second for parsing the FEC's regulations
 
@@ -18,7 +18,7 @@ How to setup two terminals (eregs API and parser)
     
     ```
     git clone https://github.com/fecgov/fec-eregs.git
-    pyenv virtualenv 3.8.x venv-eregs
+    pyenv virtualenv 3.9.x venv-eregs
     pyenv activate venv-eregs
     pip install -r requirements.txt
     ```
@@ -69,9 +69,9 @@ How to setup two terminals (eregs API and parser)
     ```   
 
 - Setup parser terminal: 
-  - In a new terminal navigate to fec-eregs repo. Create Python virtualenv 3.8.x and activate it.
+  - In a new terminal navigate to fec-eregs repo. Create Python virtualenv 3.9.x and activate it.
     ```
-    pyenv virtualenv 3.8.x eregs-parser
+    pyenv virtualenv 3.9.x eregs-parser
     pyenv activate eregs-parser
     pip install -r requirements-parsing.txt
     ```
