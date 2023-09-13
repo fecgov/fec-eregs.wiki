@@ -4,7 +4,7 @@ Ref: [Backup or Restore Wagtail PostgreSQL database in dev, staging, or producti
 ### --[1] install connect-to-service plugin (after install cf CLI) 
 (on Mac)
 
-`cf install-plugin https://github.com/18F/cf-service-connect/releases/download/1.1.0/cf-service-connect-darwin-amd64`
+`cf install-plugin https://github.com/cloud-gov/cf-service-connect/releases/download/1.1.3/cf-service-connect-darwin-amd64`
 
 To uninstall a plugin, run this command:
 `cf uninstall-plugin <plugin name>`
